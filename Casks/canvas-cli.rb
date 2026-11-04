@@ -6,25 +6,25 @@ cask "canvas-cli" do
     end
   end
 
-  version "1.15.4"
+  version "1.15.5"
 
   on_macos do
     on_arm do
-      sha256 "901184a738064f372bb04f91d522932110c41058f28109becf28fd9b0610396b"
+      sha256 "449c2ce6bdb411570e4c38d19fa6115d30a795e0a5993d3a1353db84396fa245"
       url "https://github.com/jjuanrivvera/canvas-cli/releases/download/v#{version}/canvas-cli_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8a987ed2340738e1ded754394437c4735a9a100e10e20711e9dec63063e620d6"
+      sha256 "80cd8b45b26ca78dfd3b4c8874838c73e7a4d29f962d9b11446f712e8dc08f76"
       url "https://github.com/jjuanrivvera/canvas-cli/releases/download/v#{version}/canvas-cli_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "41fcdcef7f0351e7a12194d0fa29fc8e33882a32092d59948273a1dd7624f08c"
+      sha256 "4c442096c427167723d4f3553b6831f201ed7b762722d3a7163833b6eccf0211"
       url "https://github.com/jjuanrivvera/canvas-cli/releases/download/v#{version}/canvas-cli_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6f9fcbadffaf4f8885d4c93edebdfc5deda363d7f2b61ce4a7919b4c86dfe98e"
+      sha256 "7538593b0b332b4103d0ffe8c8056c92af86a1526fbb96abbfb7bc29185ceb9e"
       url "https://github.com/jjuanrivvera/canvas-cli/releases/download/v#{version}/canvas-cli_linux_x86_64.tar.gz"
     end
   end
